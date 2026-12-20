@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071226">
+<title>TERA BIT Tower Finder</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="assets/logo.svg" alt="" width="36" height="36"><div><b>TERA BIT</b><small>Tower Finder</small></div></div>
+  <div class="gps" id="gpsPill"><i></i><span id="gpsText">GPS</span></div>
+</header>
+<main>
+  <p class="acc" id="accText">دقة الموقع: —</p>
+  <h1 id="targetName">جارٍ التحميل…</h1>
+  <p class="sub" id="targetStatus"></p>
+  <div id="alert" class="alert" hidden></div>
+  <button id="btnCompass" class="btn primary" hidden>تفعيل البوصلة</button>
+
+  <section class="compass" aria-label="بوصلة التوجيه">
+    <div class="dial" id="dial">
+      <span class="m n">ش</span><span class="m e">ق</span><span class="m s">ج</span><span class="m w">غ</span>
+    </div>
+    <div class="fix"></div>
+    <svg class="arrow" id="arrow" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 78 70 50 58 22 70Z"/></svg>
+    <div class="hub"></div>
+  </section>
+
+  <p class="turn" id="turnText">—</p>
+  <div class="stats">
+    <div><small>المسافة المباشرة</small><b id="dist">—</b></div>
+    <div><small>زاوية الاتجاه</small><b id="bear">—</b></div>
+    <div><small>الجهة</small><b id="card">—</b></div>
+  </div>
+
+  <div class="row">
+    <button id="btnRefresh" class="btn">تحديث الموقع</button>
+    <button id="btnPick" class="btn primary">اختيار برج آخر</button>
+  </div>
+  <button id="btnAuto" class="btn ghost" hidden>العودة إلى أقرب برج</button>
+
+  <section class="card">
+    <h2>أقرب الأبراج</h2>
+    <ul class="list" id="nearList"></ul>
+  </section>
+  <section class="card" id="infoCard" hidden>
+    <h2>تفاصيل البرج</h2>
+    <dl id="info"></dl>
+    <p class="los" id="los"></p>
+  </section>
+  <p class="foot">المسافة المعروضة جوية مباشرة وليست مسافة الطريق. الموقع يبقى على جهازك ولا يُرسل أو يُسجَّل.</p>
+</main>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="panel" role="dialog" aria-label="اختيار برج">
+    <div class="ph"><h2>جميع الأبراج</h2><button id="btnClose" class="btn sm">إغلاق</button></div>
+    <input id="search" type="search" placeholder="ابحث باسم البرج" autocomplete="off">
+    <ul class="list" id="allList"></ul>
+  </div>
+</div>
+<script src="js/navigation.js"></script>
+<script src="js/compass.js"></script>
+<script src="js/gps.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/towers.js"></script>
+<script src="js/obstacles.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

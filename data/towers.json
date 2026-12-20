@@ -1,0 +1,14 @@
+[
+  {"id":"hamidiya","name":"برج الحميدية","latitude":35.329248,"longitude":40.149454},
+  {"id":"sheikh-yassin","name":"برج الشيخ ياسين","latitude":35.331980,"longitude":40.151506},
+  {"id":"khasarat","name":"برج خسارات","latitude":35.329203,"longitude":40.156341},
+  {"id":"jora","name":"برج الجورة","latitude":35.342372,"longitude":40.115726},
+  {"id":"hissan","name":"برج الحصان","latitude":35.411853,"longitude":40.126105},
+  {"id":"husseiniya","name":"برج الحسينية","latitude":35.358360,"longitude":40.144130},
+  {"id":"azba","name":"برج العزبة","latitude":35.403879,"longitude":40.275496},
+  {"id":"maizila","name":"برج معيزيلة","latitude":35.410035,"longitude":40.296114},
+  {"id":"shahabat","name":"برج الشهابات","latitude":35.390792,"longitude":40.189716},
+  {"id":"khasham-marat","name":"برج خشام ومراط","latitude":35.298641,"longitude":40.280230},
+  {"id":"howeqa","name":"برج الحويقة","latitude":35.340402,"longitude":40.153318},
+  {"id":"hasan-taha","name":"برج حسن الطه","latitude":35.335915,"longitude":40.143867}
+]

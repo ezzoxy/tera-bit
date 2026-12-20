@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>إدارة الأبراج — TERA BIT</title><link rel="icon" href="../assets/logo.svg"><link rel="stylesheet" href="../css/style.css">
+<style>.fld label{display:block;color:var(--mu);font-size:14px;margin-top:6px}.fld textarea{min-height:70px}.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.act{display:flex;gap:8px}</style></head>
+<body>
+<header class="top"><div class="brand"><img src="../assets/logo.svg" width="36" height="36" alt=""><div><b>TERA BIT</b><small>لوحة إدارة الأبراج</small></div></div><a href="../index.html" style="color:var(--cy)">التطبيق</a></header>
+<main style="text-align:right">
+<section id="login" class="card"><h2>تسجيل دخول المدير</h2>
+<p class="foot" style="margin-top:0">تنبيه: هذه حماية تجريبية داخل المتصفح وليست حماية حقيقية. النشر العام يتطلب خادماً ومصادقة.</p>
+<div class="fld"><input id="pass" type="password" placeholder="كلمة المرور" autocomplete="current-password"></div>
+<button id="btnLogin" class="btn primary">دخول</button><p id="loginErr" style="color:var(--er)"></p></section>
+<section id="panel" hidden>
+<div class="row"><button id="btnNew" class="btn primary">إضافة برج</button><button id="btnExport" class="btn">تصدير JSON</button></div>
+<button id="btnReset" class="btn ghost">استعادة الأبراج الأصلية</button>
+<section class="card"><h2>الأبراج</h2><ul class="list" id="aList"></ul></section>
+<section class="card" id="formCard" hidden><h2 id="formTitle">برج</h2>
+<form id="form" class="fld" autocomplete="off">
+<label>الاسم</label><input id="f_name" required>
+<label>المنطقة</label><input id="f_region">
+<div class="g2"><div><label>خط العرض</label><input id="f_latitude" type="number" step="any" min="-90" max="90" required></div><div><label>خط الطول</label><input id="f_longitude" type="number" step="any" min="-180" max="180" required></div></div>
+<div class="g2"><div><label>ارتفاع البرج (م)</label><input id="f_height" type="number" step="any" min="0"></div><div><label>ارتفاع الهوائي (م)</label><input id="f_antennaHeight" type="number" step="any" min="0"></div></div>
+<div class="g2"><div><label>التردد (GHz)</label><input id="f_frequency" type="number" step="any" min="0"></div><div><label>الحالة</label><select id="f_status"><option value="operational">يعمل</option><option value="maintenance">تحت الصيانة</option><option value="offline">متوقف</option></select></div></div>
+<label>ملاحظات العوائق</label><textarea id="f_obstacles"></textarea>
+<label>جهات المباني المرتفعة</label><input id="f_tallBuildings">
+<label>جهات التلال والمرتفعات</label><input id="f_hills">
+<label>مناطق التغطية المعروفة</label><input id="f_coverage">
+<label>ملاحظات الفنيين</label><textarea id="f_techNotes"></textarea>
+<div class="row"><button class="btn primary" type="submit">حفظ</button><button id="btnCancel" class="btn" type="button">إلغاء</button></div>
+</form></section>
+<section class="card" id="prevCard" hidden><h2>معاينة</h2><dl id="prev"></dl></section>
+</section></main>
+<script src="../js/navigation.js"></script><script src="../js/storage.js"></script><script src="../js/towers.js"></script><script src="../js/obstacles.js"></script><script src="../js/admin.js"></script>
+</body></html>
